@@ -1,0 +1,5 @@
+# Ignore generated analysis output folders (date-stamped)
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+
+# OS
+.DS_Store
